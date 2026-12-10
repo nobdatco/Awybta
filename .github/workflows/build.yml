@@ -21,6 +21,8 @@ jobs:
 
     - name: Setup Gradle
       uses: gradle/actions/setup-gradle@v3
+      with:
+        gradle-version: 8.4  # <--- THIS IS THE FIX
 
     - name: Build Debug APK
       run: gradle assembleDebug
@@ -28,5 +30,5 @@ jobs:
     - name: Upload APK
       uses: actions/upload-artifact@v4
       with:
-        name: AwayBata-Debug
+        name: AwayBata-APK
         path: app/build/outputs/apk/debug/app-debug.apk
